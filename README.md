@@ -30,6 +30,17 @@ the phone's partitions, and Android is one reboot away.
 The scripts still carry the author's paths (`/mnt/c/zte/backup/...`, WSL); adjust `T=`, `OUT=`
 and `BIN=` at the top.
 
+## Credits
+
+The [Debian](https://www.debian.org) and [KDE](https://kde.org) projects;
+[Mesa](https://gitlab.freedesktop.org/mesa/mesa) and the [Droid-VM](https://github.com/Droid-VM/mesa)
+Mesa fork (Turnip on KGSL + Zink); [mer-hybris](https://github.com/mer-hybris) (bluebinder,
+libgbinder) and [sailfishos](https://github.com/sailfishos) (libglibutil) for the Bluetooth
+bridge; and [BusyBox](https://busybox.net). Every non-Debian binary in the image, with its exact
+source and license, is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+If something is credited wrong, please open an issue.
+
 ## License
 
 GPL-3.0-or-later for the scripts and files in this repository (see [LICENSE](LICENSE)).
